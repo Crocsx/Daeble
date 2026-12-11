@@ -1,0 +1,5 @@
+# Local scratch for tx-* commands
+.claude/tmp/
+
+# JetBrains
+.idea/
